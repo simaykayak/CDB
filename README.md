@@ -124,8 +124,6 @@ git clone https://github.com/simaykayak/CDB.git
 cd CDB
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
-
 ## Build
 
 Build the normal version:
