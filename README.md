@@ -120,7 +120,7 @@ CDB/
 ### Clone the Project
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CDB.git
+git clone https://github.com/simaykayak/CDB.git
 cd CDB
 ```
 
