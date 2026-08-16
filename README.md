@@ -7,7 +7,7 @@ This project was created to practice basic and advanced C topics in one complete
 ## Features
 
 - Create, open, list, and delete databases
-- Create, list, update, and delete tables
+- Create, list, and delete tables
 - Add columns with different data types
 - Add, show, update, search, sort, and delete records
 - Give every record an automatic and unique ID
@@ -441,17 +441,6 @@ The tests use database names beginning with `test_`. They do not delete the norm
 | Command mode | Text commands inside the program |
 
 ## Screenshots
-
-Create a `screenshots/` directory and add your own terminal screenshots with these names:
-
-```text
-screenshots/main-menu.png
-screenshots/database-menu.png
-screenshots/records.png
-screenshots/tests.png
-```
-
-After adding the files, the images will appear below on GitHub.
 
 ### Main Menu
 
