@@ -1,0 +1,26 @@
+# Executable files
+cdb
+cdb_tests
+
+# Debug files
+*.dSYM/
+
+# macOS files
+.DS_Store
+
+# Generated program files
+data/*
+backups/*
+logs/*
+
+# Generated test input
+tests/test_input.txt
+
+# Temporary build files
+*.tmp
+*.o
+
+# Keep empty project directories
+!data/.gitkeep
+!backups/.gitkeep
+!logs/.gitkeep
